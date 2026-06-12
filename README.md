@@ -92,7 +92,7 @@ langchain-gemini-langsmith/
 ### 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/your-username/langchain-gemini-langsmith.git
+git clone https://github.com/harshu5429/langchain-gemini-langsmith.git
 
 cd langchain-gemini-langsmith
 ```
